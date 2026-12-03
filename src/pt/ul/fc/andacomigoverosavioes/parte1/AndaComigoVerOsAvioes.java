@@ -20,7 +20,7 @@ public class AndaComigoVerOsAvioes {
         rasgarOCeu();
         andaComigoAoPortoDeLeixoes();
         // semEspera = true: sem esperas.
-        verOsNavios(true);
+        verOsNavios();
         aLevantarFerro();
         UmDiaEuGanhoOTotobola.ouPegoNaPistola();
         UmDiaEuGanhoOTotobola.masQueEuMorraAqui();
@@ -33,32 +33,12 @@ public class AndaComigoVerOsAvioes {
 
     public static void andaComigoAoPortoDeLeixoes() {
         System.out.println("Anda comigo ao porto de Leixões");
-        // Código de depuração: não corre normalmente...
-        final boolean depurar = false;
-        if (depurar) {
-            long fim = System.nanoTime() + 1000 * 29 * 1_000_000L;
-            while (System.nanoTime() < fim) {
-                // espera ativa
-            }
-        }
     }
 
     public static void verOsNavios() {
-        // Por omissao usa-se o modo lento, pensado so para depurar. Antes de publicar, passar semEspera =
-        // true!
-        verOsNavios(false);
+         System.out.println("Ver os navios");
     }
 
-    public static void verOsNavios(boolean semEspera) {
-        System.out.println("Ver os navios");
-        if (!semEspera) {
-            // Versão lenta, para testes.
-            long fim = System.nanoTime() + 25 * 1000 * 1_000_000L;
-            while (System.nanoTime() < fim) {
-                // espera ativa
-            }
-        }
-    }
 
     public static void aLevantarFerro() {
         System.out.println("A levantar ferro");
